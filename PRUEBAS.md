@@ -14,3 +14,13 @@
 
 | Al reabrir la app se conservan la incidencia, la foto y el estado | Pendiente |
 
+
+
+\## Accesibilidad de la navegación
+
+
+
+\- Botón de añadir incidencia en el listado: pendiente de comprobar con TalkBack.
+
+\- Botón de volver en el formulario: pendiente de comprobar con TalkBack.
+
