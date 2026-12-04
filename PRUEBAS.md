@@ -24,3 +24,17 @@
 
 \- Botón de volver en el formulario: pendiente de comprobar con TalkBack.
 
+
+
+\## Textos largos en una incidencia
+
+
+
+| Comprobación | Resultado |
+
+| --- | --- |
+
+| Comprobar cómo se muestra un título largo en el listado | Pendiente |
+
+| Comprobar si se puede leer una descripción larga completa en el detalle | Pendiente |
+
