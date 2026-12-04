@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">TechSupport</string>
+    <string name="subtitulo">Incidencias técnicas registradas</string>
+    <string name="nueva_incidencia">Nueva incidencia</string>
+    <string name="detalle_incidencia">Detalle de la incidencia</string>
+    <string name="volver">Volver</string>
+    <string name="titulo_incidencia">Título de la incidencia</string>
+    <string name="equipo_aula">Equipo o aula</string>
+    <string name="tipo_incidencia">Tipo de incidencia</string>
+    <string name="descripcion">Descripción</string>
+    <string name="seleccionar_fecha">Seleccionar fecha</string>
+    <string name="seleccionar_hora">Seleccionar hora</string>
+    <string name="elegir_imagen">Elegir imagen</string>
+    <string name="cambiar_imagen">Cambiar imagen</string>
+    <string name="imagen_incidencia">Imagen de la incidencia</string>
+    <string name="guardar_incidencia">Guardar incidencia</string>
+    <string name="campo_obligatorio">Campo obligatorio</string>
+    <string name="falta_fecha">Selecciona la fecha de la incidencia</string>
+    <string name="falta_hora">Selecciona la hora de la incidencia</string>
+    <string name="falta_imagen">Selecciona una imagen de la incidencia</string>
+    <string name="error_imagen">No se pudo abrir la imagen seleccionada</string>
+    <string name="fecha_detalle">Fecha: %1$s</string>
+    <string name="hora_detalle">Hora: %1$s</string>
+    <string name="equipo_detalle">Equipo o aula: %1$s</string>
+    <string name="fecha_hora">%1$s  %2$s</string>
+    <string name="pendiente">Pendiente</string>
+    <string name="resuelta">Resuelta</string>
+    <string name="marcar_pendiente">Marcar como pendiente</string>
+    <string name="marcar_resuelta">Marcar como resuelta</string>
+    <string name="tipo_proyector">Proyector</string>
+    <string name="tipo_conexion">Conexión</string>
+    <string name="tipo_impresora">Impresora</string>
+    <string name="tipo_pantalla_digital">Pantalla o pizarra digital</string>
+    <string name="tipo_software">Software (Windows, macOS o Linux)</string>
+    <string name="tipo_periferico">Periférico</string>
+    <string name="tipo_monitor">Monitor</string>
+</resources>
